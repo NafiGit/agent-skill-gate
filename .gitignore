@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+/report.html
+/*.report.html
+.venv/
+# Do not ignore node_modules/: examples/ ships one on purpose as demo data.
